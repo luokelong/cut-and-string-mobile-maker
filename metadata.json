@@ -1,0 +1,6 @@
+{
+  "name": "Cut & String Mobile Maker",
+  "description": "Customize characters, charms, names, cut guides & print themes in a 100% vector printable hanging mobile craft maker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
